@@ -1,16 +1,28 @@
-# Mintlify Starter Kit
+# SQFT Exchange Documentation
 
-Use the starter kit to get your docs deployed and ready to customize.
+Official documentation for SQFT Exchange - a digital real estate investment platform providing accessible and transparent investment opportunities in income-generating properties.
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+## About SQFT Exchange
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+SQFT Exchange makes real estate investment accessible to everyone with:
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
+- **Low Minimum Investment:** Start with just $100
+- **Fractional Ownership:** Own shares of premium properties
+- **Transparent Returns:** 5-12% annual dividend yields
+- **Rewards Program:** Up to 3% cashback on investments
+- **Professional Management:** Fully managed properties
+
+## Documentation Structure
+
+This repository contains:
+
+- Platform guides and getting started information
+- Investment overview and strategies
+- Property portfolio and market analysis
+- Feature documentation (mobile app, web dashboard)
+- API reference for developers
+
+**[View the live documentation](https://docs.sqft.exchange)**
 
 ## Development
 
