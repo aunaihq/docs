@@ -1,48 +1,45 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "SQFT Exchange",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#2563EB",
+    "light": "#3B82F6",
+    "dark": "#1E40AF"
   },
   "favicon": "/favicon.svg",
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Platform",
         "groups": [
           {
             "group": "Getting started",
             "pages": [
               "index",
               "quickstart",
-              "development"
+              "how-it-works"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Investment",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "investment/overview",
+              "investment/rewards"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "Properties",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
+              "properties/portfolio",
+              "properties/markets"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "Platform Features",
             "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "features/mobile-app",
+              "features/dashboard"
             ]
           }
         ]
@@ -71,13 +68,13 @@
     "global": {
       "anchors": [
         {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
+          "anchor": "Website",
+          "href": "https://sqft.exchange",
+          "icon": "globe"
         },
         {
           "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
+          "href": "https://sqft.exchange/blog",
           "icon": "newspaper"
         }
       ]
@@ -91,13 +88,13 @@
     "links": [
       {
         "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "href": "mailto:support@sqft.exchange"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
+      "label": "Start Investing",
+      "href": "https://app.sqft.exchange"
     }
   },
   "contextual": {
@@ -114,9 +111,9 @@
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "x": "https://x.com/sqftexchange",
+      "linkedin": "https://linkedin.com/company/sqft-exchange",
+      "instagram": "https://instagram.com/sqftexchange"
     }
   }
 }
